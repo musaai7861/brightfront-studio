@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brightfront Studio | Websites for local businesses</title>
-<meta name="description" content="Brightfront Studio builds fast, phone-friendly websites for local UK businesses. Free preview first, £249 one-off, live on your own domain.">
+<meta name="description" content="Brightfront Studio builds fast, phone-friendly websites for local UK businesses. Free preview first, websites from £149, live on your own domain.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -161,6 +161,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   .price-card{padding:28px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal,.words .w{opacity:1;transform:none}}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px;align-items:stretch}
+.tiers .price-card{display:flex;flex-direction:column;padding:30px}
+.tiers .price-card .btn{margin-top:auto}
+.tiers .amount{font-size:clamp(2.8rem,5vw,3.6rem)}
+.tiers .ticks{margin:16px 0 22px}
+.tier{font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--coral-deep)}
+.price-card.featured{outline:3px solid var(--coral);transform:translateY(-8px)}
+@media(max-width:980px){.tiers{grid-template-columns:1fr}.price-card.featured{transform:none}}
 </style>
 </head>
 <body>
@@ -169,7 +177,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <a class="brand" href="#"><span class="logo" aria-hidden="true"></span>Brightfront Studio</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
     <div class="navlinks" id="navlinks">
-      <a class="link" href="#work">Our work</a><a class="link" href="#how">How it works</a><a class="link" href="#price">Price</a><a class="link" href="#faq">FAQ</a>
+      <a class="link" href="#work">Our work</a><a class="link" href="#how">How it works</a><a class="link" href="#price">Prices</a><a class="link" href="#faq">FAQ</a>
       <a class="btn btn-primary" href="#start">Get a free preview</a>
     </div>
   </div>
@@ -183,7 +191,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <h1 style="margin-top:18px"><span class="line"><span>Your website is</span></span><span class="line"><span>your <span class="hl">shopfront.</span></span></span><span class="line"><span>Make it shine.</span></span></h1>
       <p class="lead fade d1">We build fast, good-looking websites for pubs, cafes, trades and local firms: made for phones, easy to find on Google, and live on your own web address.</p>
       <div class="cta-row fade d2"><a class="btn btn-primary" id="magnet" href="#start">Get a free preview</a><a class="btn btn-ghost" href="#work">See our work</a></div>
-      <div class="proof fade d3"><span>Free preview first</span><span>One fixed price</span><span>Keep your domain &amp; email</span></div>
+      <div class="proof fade d3"><span>Free preview first</span><span>From &pound;149</span><span>Keep your domain &amp; email</span></div>
     </div>
     <div class="stage" id="stage" aria-hidden="true">
       <div class="tilt" id="tilt">
@@ -235,24 +243,34 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 </section>
 
 <section id="price" class="price">
-  <div class="wrap">
-    <div>
-      <span class="eyebrow reveal">Price</span>
-      <h2 class="words" style="color:var(--bg)">One price. No surprises.</h2>
-      <p class="big reveal">Most agencies charge &pound;1,000+. We keep it simple for small businesses.</p>
+  <div class="wrap" style="display:block">
+    <span class="eyebrow reveal">Prices</span>
+    <h2 class="words" style="color:var(--bg)">Simple prices. No surprises.</h2>
+    <p class="reveal" style="color:rgba(var(--bg-rgb),.75);max-width:620px">Most agencies charge &pound;1,000+. Pick the size that fits your business. Every package starts with a free preview, and you only pay if you love it.</p>
+    <div class="tiers">
+      <div class="price-card reveal">
+        <span class="tier">Starter</span>
+        <div class="amount">&pound;149 <small>one-off</small></div>
+        <p class="muted">Cafes, takeaways, salons and trades.</p>
+        <ul class="ticks"><li>One-page site, designed for phones first</li><li>Tap-to-call, map, opening hours and contact form</li><li>Google basics set up</li><li>Live on your own domain</li><li>One round of changes</li></ul>
+        <a class="btn btn-ghost" href="#start">Get my free preview</a>
+      </div>
+      <div class="price-card featured reveal">
+        <span class="tier">Standard &middot; most popular</span>
+        <div class="amount">&pound;249 <small>one-off</small></div>
+        <p class="muted">Pubs, restaurants and busy local shops.</p>
+        <ul class="ticks"><li>Up to 5 pages or sections</li><li>Menus, galleries and events</li><li>Links to your booking or ordering system</li><li>Everything in Starter</li><li>Two rounds of changes</li></ul>
+        <a class="btn btn-primary" href="#start">Get my free preview</a>
+      </div>
+      <div class="price-card reveal">
+        <span class="tier">Professional</span>
+        <div class="amount">&pound;399 <small>one-off</small></div>
+        <p class="muted">Solicitors, accountants and estate agents.</p>
+        <ul class="ticks"><li>Up to 10 pages: services, team, fees</li><li>Call-back and enquiry forms</li><li>Space for regulator badges (e.g. SRA) and price pages</li><li>Everything in Standard</li><li>Three rounds of changes</li></ul>
+        <a class="btn btn-ghost" href="#start">Get my free preview</a>
+      </div>
     </div>
-    <div class="price-card reveal">
-      <div class="amount">&pound;249 <small>one-off</small></div>
-      <ul class="ticks">
-        <li>Up to 5 pages or sections, designed for phones first</li>
-        <li>Tap-to-call, map, opening hours and contact form</li>
-        <li>Google basics: titles, descriptions and business info</li>
-        <li>Moved onto your own domain. You keep it, and your email</li>
-        <li>Two rounds of changes</li>
-      </ul>
-      <a class="btn btn-primary" href="#start">Get my free preview</a>
-      <p class="addon"><b>Optional care plan, &pound;15/month:</b> hosting, the padlock, small text and photo changes, and a monthly check that everything works.</p>
-    </div>
+    <p class="addon reveal" style="color:rgba(var(--bg-rgb),.75);border-color:rgba(var(--bg-rgb),.2)"><b style="color:var(--bg)">Optional care plan, &pound;10/month:</b> hosting, the padlock, small text and photo changes, and a monthly check that everything works.</p>
   </div>
 </section>
 
